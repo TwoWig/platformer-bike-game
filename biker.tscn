@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cmhkbpisijopt"]
+
+[ext_resource type="Texture2D" uid="uid://cbrp0w41rbxou" path="res://icon.svg" id="1_cragf"]
+[ext_resource type="Texture2D" uid="uid://hmhvu4ohw7du" path="res://New Piskel-1.png (1).png" id="2_xaot0"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m750t"]
+texture = ExtResource("2_xaot0")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_8ntjt"]
+sources/0 = SubResource("TileSetAtlasSource_m750t")
+
+[node name="Biker" type="CharacterBody2D" unique_id=1002812122]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=45383274]
+texture = ExtResource("1_cragf")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=129882482]
+tile_set = SubResource("TileSet_8ntjt")
